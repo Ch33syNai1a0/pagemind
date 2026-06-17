@@ -1,0 +1,11 @@
+{
+  "name": "pagemind",
+  "version": "0.1.0",
+  "description": "AI webpage analyzer. Analyze any URL for SEO, content quality, and technical insights.",
+  "main": "src/cli.js",
+  "bin": { "pagemind": "./src/cli.js" },
+  "keywords": ["ai","seo","web","analysis","cli","nodejs"],
+  "author": "Ch33syNai1a0",
+  "license": "MIT",
+  "engines": { "node": ">=16.0.0" }
+}
